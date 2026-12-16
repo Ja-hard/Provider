@@ -25,7 +25,7 @@ payload:
   # - PROCESS-NAME,com.jingdong.app.mall
   # - PROCESS-NAME,com.xunmeng.pinduoduo
   # - PROCESS-NAME,com.taobao.taobao
-  # - PROCESS-NAME,com.taobao.idlefish  
+  # - PROCESS-NAME,com.taobao.idlefish
   - PROCESS-NAME,QQ.exe
   - PROCESS-NAME,WeChat.exe
   - PROCESS-NAME,cloudmusic.exe
@@ -33,6 +33,7 @@ payload:
   - PROCESS-NAME,baidunetdiskhost.exe
   - PROCESS-NAME,DownloadSDKServer.exe
   - PROCESS-NAME,Thunder.exe
+  # Tracker
   - DOMAIN-SUFFIX,dmhy.best
   - DOMAIN-SUFFIX,m-team.io
   - DOMAIN-SUFFIX,tracker.pterclub.com
@@ -40,8 +41,6 @@ payload:
   - DOMAIN-SUFFIX,skyey.win
   - DOMAIN-SUFFIX,t.et8.org
   - DOMAIN-SUFFIX,bigmodel.cn
-  - DOMAIN-KEYWORD,qwen
-  # - DOMAIN-KEYWORD,deepseek
   - DOMAIN-KEYWORD,xfltd
   # - DOMAIN-KEYWORD,cloudflare
   - DOMAIN-KEYWORD,speedtest
