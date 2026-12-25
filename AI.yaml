@@ -4,6 +4,7 @@ payload:
   # 内容：Gemini
   - PROCESS-NAME,am-gui.exe
   - PROCESS-NAME,com.google.android.apps.bard
+  - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-KEYWORD,gemini
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
